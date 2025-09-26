@@ -1,0 +1,2 @@
+# repositoriodogabrielribeiro
+meu primeiro repositório
